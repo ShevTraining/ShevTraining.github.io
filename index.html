@@ -1,1 +1,47 @@
-<h2>jjgrg</h2>
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Idiom Trainer — 100+ тренажеров английских идиом</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <h1 class="hero__title">🧠 Idiom Trainer</h1>
+      <p class="hero__subtitle">Освой английские идиомы через интерактивные тренажеры</p>
+      <div class="stats">
+        <div class="stat"><span class="stat__value" id="total-count">100+</span><span class="stat__label">тренажеров</span></div>
+        <div class="stat"><span class="stat__value" id="completed-count">0</span><span class="stat__label">пройдено</span></div>
+        <div class="stat"><span class="stat__value" id="streak-count">0</span><span class="stat__label">серия 🔥</span></div>
+      </div>
+      <div class="search-box">
+        <input type="text" id="search" placeholder="🔍 Поиск по идиомам..." autocomplete="off">
+      </div>
+      <div class="filters" id="filters">
+        <button class="filter-btn active" data-filter="all">Все</button>
+        <button class="filter-btn" data-filter="match">Соединить</button>
+        <button class="filter-btn" data-filter="choice">Выбор</button>
+        <button class="filter-btn" data-filter="fill">Вставить</button>
+        <button class="filter-btn" data-filter="order">Порядок</button>
+        <button class="filter-btn" data-filter="truefalse">Верно/Неверно</button>
+        <button class="filter-btn" data-filter="spell">Написание</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="trainers-grid" id="trainers-grid"></section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Сделано с ❤️ для изучения английского · <a href="https://github.com" target="_blank">GitHub</a></p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
